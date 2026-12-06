@@ -76,13 +76,13 @@
       <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
     </div>
-    <div class="wrap"><div class="mobile-nav" id="mobile-nav" hidden>
-        <a href="../how-to-join-fomo-family/">How to join</a>
-        <a href="../fomo-family-referral-program/">Referral program</a>
-        <a href="../fomo-family-clans/">Clans</a>
-        <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
-        <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
-    </div></div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="../how-to-join-fomo-family/">How to join</a>
+      <a href="../fomo-family-referral-program/">Referral program</a>
+      <a href="../fomo-family-clans/">Clans</a>
+      <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
+      <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
+    </div>
   </header>
 
   <main class="wrap" id="main">
@@ -97,8 +97,8 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
-            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade</p>
-            <div class="code-row"><input class="code-input" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
+            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade &middot; Solana gas covered by Fomo</p>
+            <div class="code-row"><input class="code-input" size="6" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <span class="visually-hidden" aria-live="polite"></span>
             <p class="code-note">The same code works in the app and on the web. It must be in place before your first trade.</p>
@@ -155,19 +155,19 @@
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">Is Fomo Family a different app from Fomo?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">Is Fomo Family a different app from Fomo?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>No. Fomo Family and the Fomo app are the same app. Fomo Family is the nickname for Fomo, the social crypto trading app from FOMO Labs Inc. The nickname comes from the official domain fomo.family and the Android package family.fomo.app.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Why do people call it Fomo Family?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Why do people call it Fomo Family?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>Because of the domain fomo.family and the community around the app: a Discord server called fomo family, clans that trade as teams, and a leaderboard that ranks traders, positions, and clans.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Is the $FAM token the same as Fomo Family?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Is the $FAM token the same as Fomo Family?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>No. The site fomofamily.app is a token page for $FAM. It is not the Fomo trading app and it has no referral code.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Which referral code do I use for the Fomo app?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Which referral code do I use for the Fomo app?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>CODE10. It gives 10% off spot trading fees, from 0.50% to 0.45% per trade, when it is applied before your first trade. Apply it at fomo.family/r/CODE10.</p></div></div>
         </div>
       </div>
@@ -228,6 +228,7 @@
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
@@ -235,7 +236,7 @@
         var status = card ? card.querySelector('[aria-live]') : null;
         var done = function () {
           btn.textContent = 'Copied';
-          if (status) { status.textContent = 'Copied ' + text; }
+          if (status) { status.textContent = text + ' copied to clipboard'; }
           setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {

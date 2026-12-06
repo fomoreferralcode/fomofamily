@@ -77,13 +77,13 @@
       <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
     </div>
-    <div class="wrap"><div class="mobile-nav" id="mobile-nav" hidden>
-        <a href="../how-to-join-fomo-family/">How to join</a>
-        <a href="../fomo-family-referral-program/">Referral program</a>
-        <a href="../fomo-family-clans/">Clans</a>
-        <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
-        <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
-    </div></div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="../how-to-join-fomo-family/">How to join</a>
+      <a href="../fomo-family-referral-program/">Referral program</a>
+      <a href="../fomo-family-clans/">Clans</a>
+      <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
+      <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
+    </div>
   </header>
 
   <main class="wrap" id="main">
@@ -98,8 +98,8 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
-            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade</p>
-            <div class="code-row"><input class="code-input" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
+            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade &middot; Solana gas covered by Fomo</p>
+            <div class="code-row"><input class="code-input" size="6" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <span class="visually-hidden" aria-live="polite"></span>
             <p class="code-note">You have to join first before you can earn. The code must be in place before your first trade.</p>
@@ -165,23 +165,23 @@
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">How much does a Fomo referrer earn?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">How much does a Fomo referrer earn?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>The referrer earns 25% of the fees paid by the people they referred, which is 0.1125% of the referred trading volume. It is paid by Fomo from its own share of the fee, not taken from the invited person's pocket.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">What does the invited person get?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">What does the invited person get?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>The invited person gets 10% off spot trading fees, from 0.50% to 0.45% per trade, when the code is applied before their first trade. CODE10 is one such code.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">What is my own Fomo referral code?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">What is my own Fomo referral code?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>Your referral code is your Fomo username, and your invite link is fomo.family/r/ followed by your username. Renaming your username keeps your referrals but kills your old link.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Can a recorded referrer be changed?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Can a recorded referrer be changed?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>No. A referrer that is already recorded cannot be removed or changed to a different one. This is stated in the Fomo Help Center, article 15171268.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Is there a minimum follower count to earn?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Is there a minimum follower count to earn?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-5"><div class="faq-panel-inner"><p>No. The Fomo affiliate program has no minimum follower count. The commission is described as up to 50%, but the tiers are not published, so this page does not state a tier number.</p></div></div>
         </div>
       </div>
@@ -242,6 +242,7 @@
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
@@ -249,7 +250,7 @@
         var status = card ? card.querySelector('[aria-live]') : null;
         var done = function () {
           btn.textContent = 'Copied';
-          if (status) { status.textContent = 'Copied ' + text; }
+          if (status) { status.textContent = text + ' copied to clipboard'; }
           setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {

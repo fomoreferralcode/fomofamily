@@ -77,13 +77,13 @@
       <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
     </div>
-    <div class="wrap"><div class="mobile-nav" id="mobile-nav" hidden>
-        <a href="../how-to-join-fomo-family/">How to join</a>
-        <a href="../fomo-family-referral-program/">Referral program</a>
-        <a href="../fomo-family-clans/">Clans</a>
-        <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
-        <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
-    </div></div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="../how-to-join-fomo-family/">How to join</a>
+      <a href="../fomo-family-referral-program/">Referral program</a>
+      <a href="../fomo-family-clans/">Clans</a>
+      <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
+      <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
+    </div>
   </header>
 
   <main class="wrap" id="main">
@@ -98,8 +98,8 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
-            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade</p>
-            <div class="code-row"><input class="code-input" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
+            <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade &middot; Solana gas covered by Fomo</p>
+            <div class="code-row"><input class="code-input" size="6" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
             <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
             <span class="visually-hidden" aria-live="polite"></span>
             <p class="code-note">Join with CODE10 first, then join a clan. The code must be in place before your first trade.</p>
@@ -141,23 +141,23 @@
       </div>
       <div class="faq">
         <div class="faq-item" data-open="true">
-          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What is a Fomo clan?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What is a Fomo clan?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>A clan is a group of traders with its own feed and its own leaderboard. Members see the combined PnL and holdings of the group. You find clans on the Leaderboard, and you can create your own and invite members by search or link.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Do clan members pool their money?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Do clan members pool their money?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>No. Money is never pooled. Each member trades their own balance and carries their own risk, so joining a clan carries no extra risk.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">When did Fomo clans launch?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">When did Fomo clans launch?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>Clans were added in August 2026. More than 150 clans existed within weeks, by early September 2026.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Do I need an account before joining a clan?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">Do I need an account before joining a clan?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Yes. You join a clan after your account exists. If you have not signed up yet, join with referral code CODE10 first: the code must be in place before your first trade.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Does joining a clan change my fees?<span class="faq-chevron">&#9662;</span></button>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Does joining a clan change my fees?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
           <div class="faq-panel" id="faq-panel-5"><div class="faq-panel-inner"><p>No. A clan does not change your fee. With CODE10 your spot fee is 0.45% per trade instead of 0.50%, and that comes from the referral code, not from the clan.</p></div></div>
         </div>
       </div>
@@ -217,6 +217,7 @@
 
   <script>
   (function () {
+    document.documentElement.classList.add('js');
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
@@ -224,7 +225,7 @@
         var status = card ? card.querySelector('[aria-live]') : null;
         var done = function () {
           btn.textContent = 'Copied';
-          if (status) { status.textContent = 'Copied ' + text; }
+          if (status) { status.textContent = text + ' copied to clipboard'; }
           setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
