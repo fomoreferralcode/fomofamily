@@ -61,6 +61,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="../"><span class="brand-mark">FF</span> Fomo Family Guide (CODE10)</a>
@@ -71,11 +72,19 @@
         <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
         <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
       </nav>
+      <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
     </div>
+    <div class="wrap"><div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="../how-to-join-fomo-family/">How to join</a>
+        <a href="../fomo-family-referral-program/">Referral program</a>
+        <a href="../fomo-family-clans/">Clans</a>
+        <a href="../fomo-family-vs-fomo-app/">Family vs app</a>
+        <a href="https://fomoreferralcode.github.io/fomoreferralcode/">CODE10 hub</a>
+    </div></div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="main">
     <section class="hero">
       <div class="hero-grid">
         <div class="hero-copy">
@@ -87,12 +96,10 @@
         <div class="hero-side">
           <div class="code-card">
             <p class="code-card-label">Referral code</p>
-            <p class="code-big">CODE10</p>
             <p class="code-sub">10% off spot fees &middot; <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade</p>
-            <div class="code-actions">
-              <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
-              <a class="btn btn-primary" href="https://fomo.family/r/CODE10">Join With CODE10 Now</a>
-            </div>
+            <div class="code-row"><input class="code-input" readonly value="CODE10" aria-label="Referral code"><button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button></div>
+            <a class="btn btn-primary btn-block" href="https://fomo.family/r/CODE10">Join With CODE10</a>
+            <span class="visually-hidden" aria-live="polite"></span>
             <p class="code-note">Open the invite link on the device you will sign up with. The code must be in place before your first trade.</p>
           </div>
         </div>
@@ -132,6 +139,7 @@
         <h2>What joining with CODE10 saves</h2>
         <p>Solana lowest-fee route. The discount only moves the percentage rate, so it starts to matter at $190 and above. Small trades do not change.</p>
       </div>
+      <p class="table-hint">Swipe to see the full table</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Trade size</th><th class="num">No code</th><th class="num">With CODE10</th></tr></thead>
@@ -174,35 +182,35 @@
       <p class="small">Main site: <a href="https://referralcode.site/">referralcode.site</a> &middot; <a href="https://referralcode.site/how-to-enter-fomo-referral-code/">How to enter a Fomo referral code</a> &middot; Fomo Family guide: <a href="../">What Is Fomo Family?</a></p>
     </section>
 
-    <section class="section" id="faq">
+    <section class="section section--tight" id="faq">
       <div class="section-head">
         <h2>Frequently asked questions</h2>
       </div>
       <div class="faq">
-        <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button">What is the first step to join Fomo Family?<span class="faq-chevron">&#9662;</span></button>
-          <div class="faq-panel"><div class="faq-panel-inner"><p>Open the invite link fomo.family/r/CODE10 first, on the device you will sign up with. The link records CODE10 as your referrer before you create the account.</p></div></div>
+        <div class="faq-item" data-open="true">
+          <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-panel-1">What is the first step to join Fomo Family?<span class="faq-chevron">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-1"><div class="faq-panel-inner"><p>Open the invite link fomo.family/r/CODE10 first, on the device you will sign up with. The link records CODE10 as your referrer before you create the account.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button">Can I join Fomo Family and add the code later?<span class="faq-chevron">&#9662;</span></button>
-          <div class="faq-panel"><div class="faq-panel-inner"><p>Only before your first trade, and only if no referrer is recorded. After the first trade there is no way to add a code. If you signed up without a code and have not traded, in-app support can attach one for you.</p></div></div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-2">Can I join Fomo Family and add the code later?<span class="faq-chevron">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-2"><div class="faq-panel-inner"><p>Only before your first trade, and only if no referrer is recorded. After the first trade there is no way to add a code. If you signed up without a code and have not traded, in-app support can attach one for you.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button">What is the biggest mistake when joining Fomo Family?<span class="faq-chevron">&#9662;</span></button>
-          <div class="faq-panel"><div class="faq-panel-inner"><p>Trading first and looking for a code second. The code attaches only before the first trade. The second mistake is signing up first and opening the invite link second: the link must come before the account is created.</p></div></div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">What is the biggest mistake when joining Fomo Family?<span class="faq-chevron">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>Trading first and looking for a code second. The code attaches only before the first trade. The second mistake is signing up first and opening the invite link second: the link must come before the account is created.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button">How do I know CODE10 is attached?<span class="faq-chevron">&#9662;</span></button>
-          <div class="faq-panel"><div class="faq-panel-inner"><p>Check that the code shows as attached before your first trade, then read the fee line on the first trade. A $200 Solana trade costs $0.90 or $0.95 with CODE10 and $1.00 without it.</p></div></div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">How do I know CODE10 is attached?<span class="faq-chevron">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-4"><div class="faq-panel-inner"><p>Check that the code shows as attached before your first trade, then read the fee line on the first trade. A $200 Solana trade costs $0.90 or $0.95 with CODE10 and $1.00 without it.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
-          <button class="faq-q" type="button">Do I need a seed phrase to join Fomo?<span class="faq-chevron">&#9662;</span></button>
-          <div class="faq-panel"><div class="faq-panel-inner"><p>No. Fomo creates two wallets for you (Solana and EVM) with no seed phrase to write down. Your private keys are exportable from Settings.</p></div></div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-5">Do I need a seed phrase to join Fomo?<span class="faq-chevron">&#9662;</span></button>
+          <div class="faq-panel" id="faq-panel-5"><div class="faq-panel-inner"><p>No. Fomo creates two wallets for you (Solana and EVM) with no seed phrase to write down. Your private keys are exportable from Settings.</p></div></div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="sources">
+    <section class="section section--tight" id="sources">
       <div class="section-head">
         <h2>Sources</h2>
       </div>
@@ -259,7 +267,13 @@
     document.querySelectorAll('[data-copy]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
-        var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy ' + text; }, 2000); };
+        var card = btn.closest('.code-card');
+        var status = card ? card.querySelector('[aria-live]') : null;
+        var done = function () {
+          btn.textContent = 'Copied';
+          if (status) { status.textContent = 'Copied ' + text; }
+          setTimeout(function () { btn.textContent = 'Copy ' + text; if (status) { status.textContent = ''; } }, 2000);
+        };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
@@ -274,9 +288,39 @@
     document.querySelectorAll('.faq-item').forEach(function (item) {
       var btn = item.querySelector('.faq-q');
       if (btn) btn.addEventListener('click', function () {
-        item.setAttribute('data-open', item.getAttribute('data-open') === 'true' ? 'false' : 'true');
+        var open = item.getAttribute('data-open') === 'true';
+        item.setAttribute('data-open', open ? 'false' : 'true');
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
       });
     });
+    var menuBtn = document.querySelector('.nav-menu-btn');
+    var mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', function () {
+        var open = mobileNav.hidden;
+        mobileNav.hidden = !open;
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !mobileNav.hidden) {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.focus();
+        }
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024 && !mobileNav.hidden) {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
   })();
   </script>
 </body>

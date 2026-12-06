@@ -43,6 +43,7 @@ body {
 a { color: var(--accent-bright); text-decoration: none; }
 a:hover { text-decoration: underline; }
 h1, h2, h3, h4 { color: var(--text); line-height: 1.25; margin: 0 0 0.75rem; letter-spacing: -0.025em; }
+h1, h2, h3 { text-wrap: balance; }
 h1 { font-size: 1.875rem; line-height: 1.08; font-weight: 800; }
 h2 { font-size: 1.5rem; font-weight: 700; }
 h3 { font-size: 1.25rem; font-weight: 600; }
@@ -85,7 +86,7 @@ code { font-size: 0.9em; }
   border-bottom: 1px solid var(--border-soft);
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 4rem; }
-.brand { display: flex; align-items: center; gap: 0.5rem; color: var(--text); font-weight: 700; font-size: 0.95rem; }
+.brand { display: flex; align-items: center; gap: 0.5rem; color: var(--text); font-weight: 700; font-size: 0.95rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .brand:hover { text-decoration: none; color: var(--accent-bright); }
 .brand-mark {
   display: inline-flex; align-items: center; justify-content: center;
@@ -100,7 +101,7 @@ code { font-size: 0.9em; }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 0.375rem;
   background: var(--accent); color: var(--bg); font-weight: 700; font-size: 0.875rem;
-  padding: 0.5rem 0.875rem; border-radius: 9999px; white-space: nowrap;
+  padding: 0.5rem 0.875rem; border-radius: 9999px; white-space: nowrap; min-height: 44px; flex-shrink: 0;
 }
 .nav-cta:hover { background: var(--accent-bright); text-decoration: none; }
 
@@ -137,7 +138,7 @@ code { font-size: 0.9em; }
   display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem;
   font-weight: 600; font-size: 0.875rem; border-radius: 9999px;
   padding: 0.625rem 1rem; border: 1px solid transparent; cursor: pointer;
-  font-family: var(--sans); white-space: nowrap;
+  font-family: var(--sans); white-space: nowrap; min-height: 44px;
 }
 .btn:hover { text-decoration: none; }
 .btn-primary { background: var(--accent); color: var(--bg); }
@@ -205,14 +206,14 @@ td.num, th.num { text-align: right; font-family: var(--mono); white-space: nowra
 td.mono { font-family: var(--mono); }
 
 /* FAQ */
-.faq { border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); overflow: hidden; }
+.faq { border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); overflow: hidden; max-width: 48rem; }
 .faq-item { border-bottom: 1px solid var(--border); }
 .faq-item:last-child { border-bottom: none; }
 .faq-q {
   width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   background: none; border: none; cursor: pointer; text-align: left;
   padding: 1rem 1.25rem; color: var(--text); font-family: var(--sans);
-  font-size: 0.95rem; font-weight: 600;
+  font-size: 0.95rem; font-weight: 600; min-height: 44px;
 }
 .faq-q:hover { color: var(--accent-bright); }
 .faq-chevron { flex-shrink: 0; transition: transform 0.2s ease-out; color: var(--muted); }
@@ -244,3 +245,29 @@ td.mono { font-family: var(--mono); }
 .breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
 .breadcrumb a { color: var(--muted); }
 .breadcrumb a:hover { color: var(--accent-bright); }
+
+/* Accessibility: visible keyboard focus, skip link, mobile nav, code input (UI/UX round 6 Dec 2026) */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .faq-q:focus-visible { outline: 2px solid #34d399; outline-offset: 2px; }
+.skip-link { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.skip-link:focus-visible { position: absolute; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; left: 1rem; top: 0.5rem; z-index: 100; background: var(--card); color: var(--text); padding: 0.625rem 1rem; border: 1px solid var(--accent-border); border-radius: 0.5rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.table-hint { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin: 0 0 0.5rem; }
+@media (min-width: 640px) { .table-hint { display: none; } }
+.section.section--tight { padding-top: 2rem; border-top: none; margin-top: 2rem; }
+@media (min-width: 640px) { .section.section--tight { padding-top: 2.5rem; margin-top: 2.5rem; } }
+.code-row { display: flex; gap: 0.5rem; align-items: stretch; margin-bottom: 0.75rem; }
+.code-input { flex: 1; min-width: 0; background: var(--bg); border: 1px solid var(--border); border-radius: 0.5rem; color: var(--text); font-family: var(--mono); font-size: 1.25rem; font-weight: 700; letter-spacing: 0.05em; padding: 0.625rem 0.75rem; min-height: 44px; }
+.btn-block { display: block; width: 100%; text-align: center; }
+.nav-menu-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; background: transparent; border: 1px solid var(--border); border-radius: 0.5rem; color: var(--text); font-family: var(--sans); font-size: 0.875rem; font-weight: 600; cursor: pointer; padding: 0.5rem 0.75rem; flex-shrink: 0; }
+@media (min-width: 1024px) { .nav-menu-btn { display: none; } }
+.mobile-nav { display: flex; flex-direction: column; padding: 0.5rem 0 1rem; }
+.mobile-nav[hidden] { display: none; }
+.mobile-nav a { color: var(--muted); padding: 0.625rem 0; font-size: 0.95rem; }
+.mobile-nav a:hover { color: var(--text); text-decoration: none; }
+@media (min-width: 1024px) { .mobile-nav { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dot { animation: none; }
+  .faq-chevron { transition: none; }
+  .faq-panel { transition: none; }
+}

@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="/fomofamily/assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="/fomofamily/"><span class="brand-mark">FF</span> Fomo Family Guide (CODE10)</a>
@@ -23,11 +24,18 @@
         <a href="/fomofamily/fomo-family-clans/">Clans</a>
         <a href="/fomofamily/fomo-family-vs-fomo-app/">Family vs app</a>
       </nav>
+      <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
     </div>
+    <div class="wrap"><div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="/fomofamily/how-to-join-fomo-family/">How to join</a>
+        <a href="/fomofamily/fomo-family-referral-program/">Referral program</a>
+        <a href="/fomofamily/fomo-family-clans/">Clans</a>
+        <a href="/fomofamily/fomo-family-vs-fomo-app/">Family vs app</a>
+    </div></div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="main">
     <section class="section">
       <div class="section-head">
         <p class="kicker"><span class="dot"></span> 404 - Page not found</p>
@@ -63,5 +71,37 @@
       </div>
     </div>
   </footer>
+  <script>
+  (function () {
+    var menuBtn = document.querySelector('.nav-menu-btn');
+    var mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', function () {
+        var open = mobileNav.hidden;
+        mobileNav.hidden = !open;
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !mobileNav.hidden) {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.focus();
+        }
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024 && !mobileNav.hidden) {
+          mobileNav.hidden = true;
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  })();
+  </script>
 </body>
 </html>
