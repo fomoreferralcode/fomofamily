@@ -1,5 +1,13 @@
 # Changelog - fomoreferralcode/fomofamily
 
+## 6 December 2026 - Fase 5 (C-2 + E-1 + E-2 + E-3 + C-3)
+
+- C-2 JSON-LD: all 6 spokes grow from the thin 3-node graph (WebPage, BreadcrumbList, FAQPage) to the full 9-node graph, with the Organization, WebSite, SoftwareApplication, WebApplication, Offer, and Dataset nodes copied verbatim from the family index. Dataset rule decided in this batch and applied identically in all three repos: the Dataset node stays on every content page, because it describes the open fee data each page cites, not only the index.
+- E-1 mesh: how-to-join now links to the app download guide, the vs page now links to the app APK guide, the referral-program page now links to the hub which-code page, and the index now links to the app download guide. Every family spoke now links to at least one sibling-repo page in its body (vs 0 to 1, referral-program 1 to 2, how-to-join 3 to 4, index 5 to 6).
+- E-2 de-duplication: 23 sentences rewritten from the family angle (community, the 25% referrer share, clans), all fee numbers unchanged and re-checked against the fee CSV ($0.90/$0.95/$1.00 on $200, $190 to $211 zone, $250 $1.13, 0.50% to 0.45%, perps about 0.095% per leg). The code-card subline on all 7 pages now reads "Your referrer earns 25% while you save 10%". Identical sentences over 80 characters between the hub and the family fall from 20 to 0 on all pages, and from 15 to 0 on the index pages.
+- C-3 hygiene: the self-canonical is removed from 404.html in all three repos (a noindex page gains nothing from a self-canonical, and a canonical to home would send a wrong duplicate signal). The midnight dateModified stamps on all 7 touched pages are set to the real edit time 2026-12-06T17:13:04Z; untouched pages keep their stamps. Feed: the five old items said "Sat, 06 Dec 2026" although 6 December 2026 is a Sunday, corrected to "Sun", and lastBuildDate is updated.
+- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD parses on all 7 pages with the 9-node graph; `scripts/fomo_family_check.py --check-fees` 16 rows PASS.
+
 ## 6 December 2026 - B2-3: two new pages (affiliate program, copy trading)
 
 - New page `/fomo-affiliate-program/`: the affiliate and creator program pays up to 50% of referred trading fees vs 25% standard (Help Center 14478825, updated 20 November 2026), no minimum followers, apply at fomo.family/affiliates, dashboard and dedicated manager, payout rails (Solana inside each trade, EVM collected at most once every 12 hours). Tiers behind the up to 50% rate are not published, so no tier number is stated.
