@@ -1,5 +1,14 @@
 # Changelog - fomoreferralcode/fomofamily
 
+## 7 December 2026 - Wave-2: four new pages
+
+- New page `/fomo-family-sign-up-bonus/`: no separate sign-up bonus is documented (Help Center 15171268 covers only the 10% invite discount and the 25% referrer share; HF dataset fomofamily/fomo-sign-up-bonus-code10 reaches the same verdict). The page is an honest debunk, not a bonus claim.
+- New page `/fomo-family-for-beginners/`: community angle - first hour after sign-up, feed, clans, small first trade, fee-line check, six beginner mistakes.
+- New page `/fomo-family-feed/`: follow, trade alerts, thesis posts, leaderboard (Help Center 15171239, 14436869, 14436887). Fomo has no copy trading; copyfomo.com is a third-party bot.
+- New page `/fomo-referral-code-after-signup/`: a recorded referrer cannot be removed or changed; support can attach a code only before the first trade and only if no referrer is recorded (Help Center 15171268).
+- Index links all four new pages; sitemap 7 to 11 URLs, feed 7 to 11 items, llms.txt and README updated.
+- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD 9-node graph parses on all 4 pages; `scripts/fomo_family_check.py --check-fees` 16 rows PASS; duplication sweep 0 new sentences over 80 characters.
+
 ## 6 December 2026 - Fase 5 (C-2 + E-1 + E-2 + E-3 + C-3)
 
 - C-2 JSON-LD: all 6 spokes grow from the thin 3-node graph (WebPage, BreadcrumbList, FAQPage) to the full 9-node graph, with the Organization, WebSite, SoftwareApplication, WebApplication, Offer, and Dataset nodes copied verbatim from the family index. Dataset rule decided in this batch and applied identically in all three repos: the Dataset node stays on every content page, because it describes the open fee data each page cites, not only the index.

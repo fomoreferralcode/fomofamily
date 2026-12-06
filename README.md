@@ -42,6 +42,10 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 | [Fomo Family vs Fomo App](https://fomoreferralcode.github.io/fomofamily/fomo-family-vs-fomo-app/) | The same app, two names; the $FAM token is not the app |
 | [Fomo Affiliate Program](https://fomoreferralcode.github.io/fomofamily/fomo-affiliate-program/) | Up to 50% of referred fees for creators, vs 25% standard; no minimum followers |
 | [Does Fomo Have Copy Trading?](https://fomoreferralcode.github.io/fomofamily/does-fomo-have-copy-trading/) | No copy trading; follow plus alerts, thesis posts, and a leaderboard instead |
+| [Fomo Family Sign-Up Bonus](https://fomoreferralcode.github.io/fomofamily/fomo-family-sign-up-bonus/) | There is no separate bonus. The benefit is the 10% discount with CODE10, and this page shows the proof. |
+| [Fomo Family for Beginners](https://fomoreferralcode.github.io/fomofamily/fomo-family-for-beginners/) | The first hour after sign-up: confirm the code, fund the account, follow traders, join a clan, trade small. |
+| [Fomo Family Feed](https://fomoreferralcode.github.io/fomofamily/fomo-family-feed/) | Follow traders, get trade alerts, read thesis posts, and check the leaderboard. No copy trading inside. |
+| [Fomo Referral Code After Signup](https://fomoreferralcode.github.io/fomofamily/fomo-referral-code-after-signup/) | A recorded referrer cannot be changed. Support can attach a code only before the first trade. |
 
 ## The fee check
 
@@ -85,6 +89,7 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 
 ## Changelog
 
+- 7 December 2026: Wave-2. Four new pages (sign-up bonus debunk, for beginners, feed, referral code after signup) + sitemap, feed, llms.txt, README, index links. See [CHANGELOG.md](CHANGELOG.md).
 - 6 December 2026: Wave-1. Index + 4 spokes (how to join, referral program, clans, family vs app) + open data + QR invite bridge. See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
