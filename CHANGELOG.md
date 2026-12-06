@@ -1,5 +1,14 @@
 # Changelog - fomoreferralcode/fomofamily
 
+## 6 December 2026 - D2 trust + consistency (copy error, footer touch, ghost promise, check-fees, nav, Play rating)
+
+- Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, long-press the code" (all 5 pages). The code card gains the visible .copy-status line the hub already had, plus its CSS.
+- Footer links now have 0.625rem vertical padding (about 40px touch target). Nav blur keeps a one-line purpose comment in styles.css.
+- Ghost promise removed: the index debunk paragraph no longer says "until the dedicated Wave-3 page is live". The /fomo-family-referral-code/ page stays a Wave-3 item, not this push.
+- Nav item 5 (CODE10 hub) removed from the desktop and mobile nav on all 5 pages; the hub link stays in the footer "Elsewhere" list, so the nav now has 4 family items.
+- Install step on the index now carries the sourced Google Play figure: 4.6 out of 5 from 9.49K reviews, version 1.108.4, updated 30 November 2026, 1M+ downloads.
+- scripts/fomo_family_check.py gains --check-fees, ported from the app checker: it validates every fee-table row in index.html and README.md plus the referrer-share table on the referral-program page (16 rows, PASS; fails on a deliberately wrong $250 row).
+
 ## 6 December 2026 - Fase A audit fixes (staging, not yet pushed)
 
 - $190 shown as two honest outcomes everywhere it appears: the index fee table now reads "$0.95 or $0.86" (saved "$0.00 or $0.09"), and the fee-band prose on the index, the how-to-join page, and the README now says the Help Center gives two answers at exactly $190 (the $0.95 floor, or the 0.45% rate, $0.86). The "$5 to $47.50" band overlap in the index prose is fixed to "$5 to under $47.50".

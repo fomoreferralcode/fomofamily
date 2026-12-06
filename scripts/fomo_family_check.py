@@ -13,12 +13,17 @@ Usage:
     python3 scripts/fomo_family_check.py --check-200
     python3 scripts/fomo_family_check.py --check-facts data/fomo-family-facts-2026.json
     python3 scripts/fomo_family_check.py --audit-registry data/fomo-family-referral-codes-2026.csv
+    python3 scripts/fomo_family_check.py --check-fees
 """
 import argparse
 import csv
 import json
 import re
 import sys
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 SOLANA_STD_PCT = 0.0050
 REF_DISCOUNT = 0.10
@@ -148,6 +153,109 @@ def audit_registry(path: str) -> dict:
     }
 
 
+def _expected_fees(amount):
+    """(no-code fee, with-CODE10 fee) for a Solana lowest-fee-route trade.
+
+    Returns None for the with-code fee inside the $190-$211 zone, where the
+    Help Center gives two answers (the $0.95 floor or the percentage rate).
+    """
+    amt = Decimal(str(amount))
+    if amt < 5:
+        return (Decimal("0.10"), Decimal("0.10"))
+    if amt < Decimal("47.50"):
+        v = (amt * Decimal("0.02")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+        return (v, v)
+    if amt < 190:
+        return (Decimal("0.95"), Decimal("0.95"))
+    std = (amt * Decimal("0.005")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if amt <= 211:
+        return (std, None)
+    code = (amt * Decimal("0.0045")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return (std, code)
+
+
+def _parse_fee_cells(cells):
+    """Fee-cell text ('$0.90 or $0.95', '0.10') -> list of Decimals."""
+    return [Decimal(x) for x in re.findall(r"([\d.]+)", " ".join(cells))]
+
+
+def cmd_check_fees(_args):
+    """Every fee-table row in index.html and README.md matches the fee bands
+    (the $190-$211 zone must list both outcomes), and every row of the
+    referrer-share table on the referral-program page matches the with-CODE10
+    fee plus 25% of that fee, rounded half up to cents."""
+    ok = True
+    total = 0
+    html_re = re.compile(
+        r'<tr><td>\$([\d,]+)</td><td class="num">([^<]*)</td><td class="num">([^<]*)</td>')
+    md_re = re.compile(
+        r'^\| \$([\d,]+) \| \$([^|]*) \| \$([^|]*) \|', re.M)
+    sources = [
+        (ROOT / "index.html", html_re),
+        (ROOT / "README.md", md_re),
+    ]
+    for path, pattern in sources:
+        rel = path.relative_to(ROOT)
+        rows = pattern.findall(path.read_text())
+        if not rows:
+            print("FAIL: %s: no fee-table rows found" % rel)
+            ok = False
+            continue
+        for size_s, no_s, code_s in rows:
+            total += 1
+            amount = Decimal(size_s.replace(",", ""))
+            exp_no, exp_code = _expected_fees(amount)
+            got_no = _parse_fee_cells([no_s])
+            got_code = _parse_fee_cells([code_s])
+            label = "%s $%s" % (rel, format(amount, "g"))
+            if got_no != [exp_no]:
+                print("FAIL: %s: no-code fee is %s, expect $%.2f" % (label, got_no, exp_no))
+                ok = False
+                continue
+            if exp_code is None:
+                # $190-$211 zone: the cell must list both honest outcomes,
+                # the $0.95 floor and the percentage rate.
+                rate = (amount * Decimal("0.0045")).quantize(
+                    Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if set(got_code) != {Decimal("0.95"), rate}:
+                    print("FAIL: %s: with-CODE10 fee is %s, expect both "
+                          "$0.95 floor and $%.2f rate in the $190-$211 zone"
+                          % (label, got_code, rate))
+                    ok = False
+                    continue
+                print("OK   %s: no-code $%.2f, CODE10 both zone outcomes" % (label, exp_no))
+            elif got_code != [exp_code]:
+                print("FAIL: %s: with-CODE10 fee is %s, expect $%.2f" % (label, got_code, exp_code))
+                ok = False
+                continue
+            else:
+                print("OK   %s: no-code $%.2f, CODE10 $%.2f" % (label, exp_no, exp_code))
+    ref_path = ROOT / "fomo-family-referral-program" / "index.html"
+    ref_re = re.compile(
+        r'<tr><td>\$([\d,]+)</td><td class="num">([^<]*)</td><td class="num">([^<]*)</td>')
+    ref_rows = ref_re.findall(ref_path.read_text())
+    if not ref_rows:
+        print("FAIL: fomo-family-referral-program/index.html: no referrer-share rows found")
+        ok = False
+    for size_s, fee_s, share_s in ref_rows:
+        total += 1
+        amount = Decimal(size_s.replace(",", ""))
+        _exp_no, exp_code = _expected_fees(amount)
+        got_fee = _parse_fee_cells([fee_s])
+        got_share = _parse_fee_cells([share_s])
+        label = "fomo-family-referral-program/index.html $%s" % format(amount, "g")
+        exp_share = (exp_code * Decimal("0.25")).quantize(
+            Decimal("0.01"), rounding=ROUND_HALF_UP)
+        if got_fee != [exp_code] or got_share != [exp_share]:
+            print("FAIL: %s: fee paid %s (expect $%.2f), referrer share %s (expect $%.2f)"
+                  % (label, got_fee, exp_code, got_share, exp_share))
+            ok = False
+            continue
+        print("OK   %s: fee paid $%.2f, referrer share $%.2f" % (label, exp_code, exp_share))
+    print("check-fees: %d rows, %s" % (total, "PASS" if ok else "FAIL"))
+    return 0 if ok else 1
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Fomo Family Checker (referral code CODE10)"
@@ -164,8 +272,14 @@ def main() -> None:
                         help="Validate the Fomo Family facts JSON file")
     parser.add_argument("--audit-registry", metavar="CSV",
                         help="Audit the small family registry CSV")
+    parser.add_argument("--check-fees", action="store_true",
+                        help="Validate every fee-table row in index.html and README.md "
+                        "plus the referrer-share table against the fee bands")
     parser.add_argument("--json", action="store_true", help="Print JSON output")
     args = parser.parse_args()
+
+    if args.check_fees:
+        sys.exit(0 if cmd_check_fees([]) == 0 else 1)
 
     if args.check_200:
         out = check_200()
