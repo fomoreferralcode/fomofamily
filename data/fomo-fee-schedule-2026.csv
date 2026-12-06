@@ -15,5 +15,7 @@ Lower-fee major tokens,excluded_spot_tier,BTC ETH SOL BNB and select majors,0.05
 Solana,fee_line_check,200 USDC trade no code,1.00 USDC,n/a (no code),n/a,covered_by_fomo,2,n/a,help_14436214,2026-12-06
 Solana,fee_line_check,200 USDC trade CODE10 percentage rate,1.00 USDC,0.90 USDC,yes_10_pct_off,covered_by_fomo,2,0.225 USDC,help_14436214_and_15171268,2026-12-06
 Solana,fee_line_check,200 USDC trade CODE10 fixed floor,1.00 USDC,0.95 USDC,yes_10_pct_off,covered_by_fomo,2,0.2375 USDC,help_14436214_and_15171268,2026-12-06
-Solana,fee_line_check,250 USDC trade,1.25 USDC,1.13 USDC,yes_10_pct_off,covered_by_fomo,2,0.2825 USDC,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,190 USDC trade CODE10 percentage rate,0.95 USDC,0.86 USDC,yes_10_pct_off,covered_by_fomo,2,0.21375 USDC,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,190 USDC trade CODE10 fixed floor,0.95 USDC,0.95 USDC,yes_10_pct_off,covered_by_fomo,2,0.2375 USDC,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,250 USDC trade,1.25 USDC,1.13 USDC,yes_10_pct_off,covered_by_fomo,2,0.28125 USDC,help_14436214_and_15171268,2026-12-06
 Perps,perps_taker,any size,0.095% per leg,0.095% per leg,no_referral_discount_verified,venue_collateral,varies,not_applicable_to_spot_code,help_15453645,2026-12-06

@@ -1,11 +1,28 @@
 # Changelog - fomoreferralcode/fomofamily
 
+## 6 December 2026 - Fase A audit fixes (staging, not yet pushed)
+
+- $190 shown as two honest outcomes everywhere it appears: the index fee table now reads "$0.95 or $0.86" (saved "$0.00 or $0.09"), and the fee-band prose on the index, the how-to-join page, and the README now says the Help Center gives two answers at exactly $190 (the $0.95 floor, or the 0.45% rate, $0.86). The "$5 to $47.50" band overlap in the index prose is fixed to "$5 to under $47.50".
+- How-to-join Step 4 now follows Help Center article 15171268 verbatim: the mobile app asks for a code at login (paste CODE10 there), a code from the invite link applies on its own after login on the web app, a code can only be applied until the first trade, in-app support can attach a code before the first trade when no referrer is recorded, and a recorded referrer cannot be removed or changed.
+- Meta descriptions on all 5 pages trimmed to 147-158 characters, each matching its page content and its JSON-LD description.
+- LICENSE added: CC BY 4.0 full text for site content and open data, copied from the CODE10 hub. LICENSE-CODE added: MIT for code (Python CLI, stylesheets), copied from the CODE10 hub. The README license badge now links to LICENSE, and a License section links to both files.
+- Fee schedule CSV: the $250 referrer share corrected from 0.2825 to 0.28125 USDC (25% of the unrounded $1.125 fee); two $190 fee-line-check rows added (CODE10 percentage rate $0.86, fixed floor $0.95).
+- Fee checker CLI: fixed the duplicated "With CODE10" segment in the Standard Fee line; orders in the 190-211 USDC zone now print the note that the zone is unanswered by the Help Center.
+- Help Center slug updated to the final form: supported-blockchains to supported-chains (index, family-vs-app page, llms.txt, README).
+- og:locale (en_US) and og:updated_time (2026-12-06T00:00:00Z) added to the 4 spokes; og:locale added to the index (it already had og:updated_time).
+- Label fix: "Hub + 4 spokes" corrected to "Index + 4 spokes" (this repo is not the hub).
+
+## 6 December 2026 - UI/UX upgrade + dead-link fix (commit 4b7db010)
+
+- UI/UX upgrade pass aligning the pages with the CODE10 hub template.
+- Fixed the dead link on the index page: the referral-code section now links to the hub comparison page (which Fomo referral code gives the most) instead of the not-yet-built `/fomo-family-referral-code/` page.
+
 ## 6 December 2026 - Wave-1 (first push)
 
-- Hub `/` (What Is Fomo Family? Join With Referral Code CODE10) + 4 spokes: `/how-to-join-fomo-family/`, `/fomo-family-referral-program/`, `/fomo-family-clans/`, `/fomo-family-vs-fomo-app/`.
-- Referral-code section inside the hub (not a slug of its own): direct answer CODE10 + Kingston debunk table + link to the hub comparison page. The `/fomo-family-referral-code/` page itself stays in the `fomoreferralcode` hub (Wave-3) per research decision §4.3: one phrase, one home per hostname.
+- Index `/` (What Is Fomo Family? Join With Referral Code CODE10) + 4 spokes: `/how-to-join-fomo-family/`, `/fomo-family-referral-program/`, `/fomo-family-clans/`, `/fomo-family-vs-fomo-app/`.
+- Referral-code section inside the index page (not a slug of its own): direct answer CODE10 + Kingston debunk table + link to the hub comparison page. The `/fomo-family-referral-code/` page itself stays in the `fomoreferralcode` hub (Wave-3) per research decision §4.3: one phrase, one home per hostname.
 - Open data: fee schedule CSV, family facts JSON (source + check date per fact), quick answers JSON, small family-phrase code registry CSV (CODE10 + false-claim codes), and the `scripts/fomo_family_check.py` checker (fee calculator, $200 check, facts validation, registry audit).
-- QR invite bridge on the hub code card (inline SVG, opens fomo.family/r/CODE10).
+- QR invite bridge on the index code card (inline SVG, opens fomo.family/r/CODE10).
 - Meta: robots.txt, sitemap.xml (5 URLs, lastmod 2026-12-06), llms.txt, feed.xml (5 items), 404.html.
 - Clan dates verified 6 December 2026 from three independent pages (Kimi, solanalevelup Substack, Yieldo) plus the Help Center Features collection: clans added August 2026, more than 150 clans by early September 2026.
 - All facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, 15453645 and the Features collection.

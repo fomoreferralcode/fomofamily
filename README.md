@@ -3,7 +3,7 @@
 ![Checked 6 December 2026](https://img.shields.io/badge/checked-6%20December%202026-emerald)
 ![Code](https://img.shields.io/badge/code-CODE10-10b981)
 ![Discount](https://img.shields.io/badge/spot%20fee-0.50%25%20%E2%86%92%200.45%25-10b981)
-![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](https://github.com/fomoreferralcode/fomofamily/blob/main/LICENSE)
 
 **Fomo Family is the nickname for Fomo, the social crypto trading app from FOMO Labs Inc. This guide explains what it is, how the referral code works, and how to join with CODE10 for 10% off spot fees (0.50% to 0.45% per trade), applied before the first trade.**
 
@@ -18,6 +18,7 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 - [What this guide is not](#what-this-guide-is-not)
 - [Sources](#sources)
 - [Changelog](#changelog)
+- [License](#license)
 
 ## Quick answers
 
@@ -40,7 +41,7 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 
 ## The fee check
 
-Solana lowest-fee route. The 10% discount only moves the percentage rate, so it starts to matter at $190 and above.
+Solana lowest-fee route. The 10% discount only moves the percentage rate. At exactly $190 the Help Center gives two answers: the $0.95 floor, or the 0.45% rate ($0.86).
 
 | Trade size | No code | With CODE10 |
 |---|---:|---:|
@@ -71,7 +72,7 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 
 - Fomo Help Center 15171268: How referral codes and fee discounts work - https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
 - Fomo Help Center 14436214: Trading fees on Fomo - https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
-- Fomo Help Center 14436558: Supported blockchains - https://help.fomo.family/en/articles/14436558-supported-blockchains
+- Fomo Help Center 14436558: Supported chains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Help Center: Features collection (clans, feed, leaderboard) - https://help.fomo.family/en/collections/19294006-features
 - Main site: https://referralcode.site/
@@ -80,4 +81,8 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 
 ## Changelog
 
-- 6 December 2026: Wave-1. Hub + 4 spokes (how to join, referral program, clans, family vs app) + open data + QR invite bridge. See [CHANGELOG.md](CHANGELOG.md).
+- 6 December 2026: Wave-1. Index + 4 spokes (how to join, referral program, clans, family vs app) + open data + QR invite bridge. See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT. Full texts: [LICENSE](https://github.com/fomoreferralcode/fomofamily/blob/main/LICENSE) (CC BY 4.0) and [LICENSE-CODE](https://github.com/fomoreferralcode/fomofamily/blob/main/LICENSE-CODE) (MIT).
