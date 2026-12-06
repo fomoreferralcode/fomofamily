@@ -13,6 +13,8 @@
 - **Fee check:** A $200 trade costs $0.90 or $0.95 with CODE10, $1.00 without it. A $250 trade costs $1.13 with CODE10, $1.25 without it.
 - **Gas and perps:** Gas is covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified.
 - **False claims:** No code gives 25%, 50%, 95%, or 100% off. The cap on every valid code is 10%.
+- **Affiliate program:** Up to 50% of the trading fees paid by the people you refer, vs 25% for a standard referrer. No minimum follower count. Apply at fomo.family/affiliates.
+- **Copy trading:** Fomo has no copy trading feature. Follow plus trade alerts, thesis posts, and a leaderboard are what it offers instead.
 
 ## Pages
 
@@ -21,6 +23,8 @@
 - [Fomo Family Referral Program: How the 25% Works (CODE10)](https://fomoreferralcode.github.io/fomofamily/fomo-family-referral-program/)
 - [Fomo Family Clans: Trade as a Team (CODE10)](https://fomoreferralcode.github.io/fomofamily/fomo-family-clans/)
 - [Fomo Family vs Fomo App: The Same App, Two Names (CODE10)](https://fomoreferralcode.github.io/fomofamily/fomo-family-vs-fomo-app/)
+- [Fomo Affiliate Program: Earn Up to 50% With CODE10](https://fomoreferralcode.github.io/fomofamily/fomo-affiliate-program/)
+- [Does Fomo Have Copy Trading? No, and This Is Why](https://fomoreferralcode.github.io/fomofamily/does-fomo-have-copy-trading/)
 
 ## Open Data
 
@@ -36,6 +40,9 @@
 - Fomo Help Center 14436214: Trading fees on Fomo - https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
 - Fomo Help Center 14436558: Supported chains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
+- Fomo Help Center 14478825: The affiliate and creator program - https://help.fomo.family/en/articles/14478825-the-affiliate-and-creator-program
+- Fomo Help Center 15171239: Does fomo have copy trading - https://help.fomo.family/en/articles/15171239-does-fomo-have-copy-trading
+- Fomo Help Center 14436869: Following other traders - https://help.fomo.family/en/articles/14436869-following-other-traders
 - Fomo Help Center: Features collection (clans, feed, leaderboard) - https://help.fomo.family/en/collections/19294006-features
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/

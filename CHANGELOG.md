@@ -1,5 +1,11 @@
 # Changelog - fomoreferralcode/fomofamily
 
+## 6 December 2026 - B2-3: two new pages (affiliate program, copy trading)
+
+- New page `/fomo-affiliate-program/`: the affiliate and creator program pays up to 50% of referred trading fees vs 25% standard (Help Center 14478825, updated 20 November 2026), no minimum followers, apply at fomo.family/affiliates, dashboard and dedicated manager, payout rails (Solana inside each trade, EVM collected at most once every 12 hours). Tiers behind the up to 50% rate are not published, so no tier number is stated.
+- New page `/does-fomo-have-copy-trading/`: direct answer in the title, Fomo has no copy trading feature (Help Center 15171239). What it has instead: follow plus trade alerts, thesis posts, a live feed, and a leaderboard (Help Center 14436869). Index links both new pages; both are in sitemap.xml, llms.txt, feed.xml, and README.md.
+- Fase A CHANGELOG heading corrected: it said "(staging, not yet pushed)" although Fase A is live as ba3de70c. The heading now states the live status.
+
 ## 6 December 2026 - D2 trust + consistency (copy error, footer touch, ghost promise, check-fees, nav, Play rating)
 
 - Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, long-press the code" (all 5 pages). The code card gains the visible .copy-status line the hub already had, plus its CSS.
@@ -9,7 +15,7 @@
 - Install step on the index now carries the sourced Google Play figure: 4.6 out of 5 from 9.49K reviews, version 1.108.4, updated 30 November 2026, 1M+ downloads.
 - scripts/fomo_family_check.py gains --check-fees, ported from the app checker: it validates every fee-table row in index.html and README.md plus the referrer-share table on the referral-program page (16 rows, PASS; fails on a deliberately wrong $250 row).
 
-## 6 December 2026 - Fase A audit fixes (staging, not yet pushed)
+## 6 December 2026 - Fase A audit fixes (live as ba3de70c)
 
 - $190 shown as two honest outcomes everywhere it appears: the index fee table now reads "$0.95 or $0.86" (saved "$0.00 or $0.09"), and the fee-band prose on the index, the how-to-join page, and the README now says the Help Center gives two answers at exactly $190 (the $0.95 floor, or the 0.45% rate, $0.86). The "$5 to $47.50" band overlap in the index prose is fixed to "$5 to under $47.50".
 - How-to-join Step 4 now follows Help Center article 15171268 verbatim: the mobile app asks for a code at login (paste CODE10 there), a code from the invite link applies on its own after login on the web app, a code can only be applied until the first trade, in-app support can attach a code before the first trade when no referrer is recorded, and a recorded referrer cannot be removed or changed.

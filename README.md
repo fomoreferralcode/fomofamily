@@ -28,6 +28,8 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 - **What is a clan?** A group of traders with its own feed and leaderboard. Money is never pooled: each member trades their own balance.
 - **Does the code work on perps?** No referral discount on perps has been verified. Perps taker fees are about 0.095% per leg.
 - **What is the $FAM token?** Not the app. The site fomofamily.app is a token page. It has no referral code.
+- **What is the Fomo affiliate program?** Up to 50% of the trading fees paid by the people you refer, vs 25% for a standard referrer. No minimum follower count. Apply at fomo.family/affiliates.
+- **Does Fomo have copy trading?** No. Follow plus trade alerts, thesis posts, and a leaderboard are what it offers instead.
 
 ## Pages
 
@@ -38,6 +40,8 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 | [Fomo Family Referral Program](https://fomoreferralcode.github.io/fomofamily/fomo-family-referral-program/) | The 25% referrer share, your own code (your username), honest limits |
 | [Fomo Family Clans](https://fomoreferralcode.github.io/fomofamily/fomo-family-clans/) | Trade as a team: own feed, own leaderboard, money never pooled |
 | [Fomo Family vs Fomo App](https://fomoreferralcode.github.io/fomofamily/fomo-family-vs-fomo-app/) | The same app, two names; the $FAM token is not the app |
+| [Fomo Affiliate Program](https://fomoreferralcode.github.io/fomofamily/fomo-affiliate-program/) | Up to 50% of referred fees for creators, vs 25% standard; no minimum followers |
+| [Does Fomo Have Copy Trading?](https://fomoreferralcode.github.io/fomofamily/does-fomo-have-copy-trading/) | No copy trading; follow plus alerts, thesis posts, and a leaderboard instead |
 
 ## The fee check
 
