@@ -143,7 +143,7 @@
       "mainEntity": [
         { "@type": "Question", "name": "What is Fomo Family?", "acceptedAnswer": { "@type": "Answer", "text": "Fomo Family is the nickname for Fomo, the social crypto trading app from FOMO Labs Inc. The name comes from the official domain fomo.family and the Android package family.fomo.app. It is the same app, not a separate product." } },
         { "@type": "Question", "name": "Which referral code do I use to join Fomo Family?", "acceptedAnswer": { "@type": "Answer", "text": "CODE10. It gives 10% off spot trading fees, from 0.50% to 0.45% per trade, when it is applied before your first trade. Apply it at fomo.family/r/CODE10." } },
-        { "@type": "Question", "name": "Can a referral code be changed after it is recorded?", "acceptedAnswer": { "@type": "Answer", "text": "No. Once Fomo records a referrer for an account, that referrer stays: the programme gives no way to remove or swap them. This is stated in the Fomo Help Center, article 15171268." } },
+        { "@type": "Question", "name": "Can a referral code be changed after it is recorded?", "acceptedAnswer": { "@type": "Answer", "text": "No. After Fomo logs a referrer on an account, that referrer is locked in: the programme offers no way to take them off or replace them. This is stated in the Fomo Help Center, article 15171268." } },
         { "@type": "Question", "name": "What is a Fomo clan?", "acceptedAnswer": { "@type": "Answer", "text": "A clan is a group of traders with its own feed and its own leaderboard. Members see the combined PnL and holdings of the group. Money is never pooled: each member trades their own balance, so joining a clan carries no extra risk." } },
         { "@type": "Question", "name": "How do I check that CODE10 worked?", "acceptedAnswer": { "@type": "Answer", "text": "Make a first trade and read the fee line on the quote. A $200 Solana trade reads three ways: $0.90 with CODE10 on the percentage rate, $0.95 with CODE10 on the fixed floor, or $1.00 with no code at all. A $250 trade costs $1.13 with CODE10 and $1.25 without it." } },
         { "@type": "Question", "name": "Does the Fomo Family code work on perps?", "acceptedAnswer": { "@type": "Answer", "text": "No referral discount on perps has been verified. Perps sit outside the spot code: taker fees run about 0.095% per leg, about $1.90 per $1,000 round trip, and CODE10 does not move perps pricing." } }
@@ -214,7 +214,7 @@
       <div class="grid-2">
         <div class="card"><h3>What is Fomo Family?</h3><p>Fomo Family is the nickname for Fomo, the social crypto trading app. The name comes from the domain fomo.family and the Android package family.fomo.app. It is the same app, not a separate product.</p></div>
         <div class="card"><h3>Which code do I use?</h3><p>CODE10. It gives 10% off spot trading fees, from 0.50% to 0.45% per trade, when applied before your first trade. Join at <a href="https://fomo.family/r/CODE10">fomo.family/r/CODE10</a>.</p></div>
-        <div class="card"><h3>Can a code be changed?</h3><p>No. Once Fomo records a referrer for an account, that referrer stays: the programme gives no way to remove or swap them. This is the exact rule in Help Center article 15171268.</p></div>
+        <div class="card"><h3>Can a code be changed?</h3><p>No. After Fomo logs a referrer on an account, that referrer is locked in: the programme offers no way to take them off or replace them. This is the exact rule in Help Center article 15171268.</p></div>
         <div class="card"><h3>What is a clan?</h3><p>A clan is a group of traders with its own feed and leaderboard. Money is never pooled: each member trades their own balance, so joining a clan carries no extra risk.</p></div>
         <div class="card"><h3>How do I check it worked?</h3><p>Read the fee line on your first trade. A $200 Solana trade costs $0.90 or $0.95 with CODE10, and $1.00 with no code. A $250 trade costs $1.13 with CODE10 and $1.25 without it.</p></div>
         <div class="card"><h3>Does it work on perps?</h3><p>No referral discount on perps has been verified. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip.</p></div>
@@ -275,7 +275,7 @@
     <section class="section" id="fee-check">
       <div class="section-head">
         <h2>Fee check: prove the code worked</h2>
-        <p>Solana lowest-fee route. Small trades stay put: under $5 the fee is $0.10, $5 to under $47.50 it is 2%, and $47.50 to $190 it is a $0.95 floor. The 10% discount only moves the percentage rate. At exactly $190 the Help Center gives two answers: the $0.95 floor, or the 0.45% rate ($0.86).</p>
+        <p>Solana lowest-fee route. Small trades stay put: under $5 the fee is $0.10, $5 to under $47.50 it is 2%, and $47.50 to $190 it is a $0.95 floor. The 10% discount only moves the percentage rate. At a trade of exactly $190, the Help Center points two ways: the $0.95 floor, or the 0.45% rate, which comes to $0.86.</p>
       </div>
       <p class="table-hint">Swipe to see the full table</p>
       <div class="table-wrap">
@@ -293,7 +293,7 @@
         </table>
       </div>
       <div class="callout callout-warn">
-        <p><strong>The $200 line has three honest outcomes.</strong> A $200 Solana trade costs $1.00 with no code. With CODE10 the line reads $0.90 when the percentage rate applies, or $0.95 when the $0.95 floor applies instead. The Help Center stays silent on which one applies in the $190 to $211 zone: 0.95 / 0.0045 = 211.11, so the floor and the percentage rate meet at about $211. Either $0.90 or $0.95 on the fee line proves the code is active. $1.00 proves it is not.</p>
+        <p><strong>The $200 line has three honest outcomes.</strong> A $200 Solana trade costs $1.00 with no code. With CODE10 the line reads $0.90 when the percentage rate applies, or $0.95 when the $0.95 floor applies instead. The Help Center gives no answer for which one rules in the $190 to $211 zone: 0.95 / 0.0045 = 211.11, so the floor and the percentage rate meet at about $211. Either $0.90 or $0.95 on the fee line proves the code is active. $1.00 proves it is not.</p>
       </div>
       <p>Gas is a separate line. Fomo covers network gas, priority fees, and token rent on Solana only. On every other network, network fees are paid by you on top of the 0.50% fee. Perps are priced separately too: the taker fee is about 0.095% per leg, about $1.90 per $1,000 round trip, and no referral discount on perps has been verified. Full fee tables: <a href="https://fomoreferralcode.github.io/fomoreferralcode/fomo-trading-fees/">Fomo trading fees</a> on the CODE10 hub.</p>
     </section>
@@ -305,8 +305,8 @@
       </div>
       <div class="grid-3">
         <div class="card"><span class="card-tag">Step 1</span><h3>Open the invite link</h3><p>Tap <a href="https://fomo.family/r/CODE10">fomo.family/r/CODE10</a> on the device you will sign up with. It opens Fomo with CODE10 as your referrer.</p></div>
-        <div class="card"><span class="card-tag">Step 2</span><h3>Install the app</h3><p>Install Fomo from the invite flow, from Google Play (package family.fomo.app) or the App Store. There is no official Fomo APK outside the stores. The step-by-step install guide is the <a href="https://fomoreferralcode.github.io/fomoapp/fomo-app-download/">Fomo app download</a> page on the app guide. Google Play rates it 4.6 out of 5 from 9.49K reviews, version 1.108.4, updated 30 November 2026, with 1M+ downloads.</p></div>
-        <div class="card"><span class="card-tag">Step 3</span><h3>Sign up</h3><p>Sign up with Apple ID or Google. Signing up creates two wallets for you, Solana and EVM, and there is no seed phrase to write down.</p></div>
+        <div class="card"><span class="card-tag">Step 2</span><h3>Install the app</h3><p>Get Fomo through the invite flow, either from Google Play, where it is listed under the package family.fomo.app, or from the App Store. There is no official Fomo APK outside the stores. The step-by-step install guide is the <a href="https://fomoreferralcode.github.io/fomoapp/fomo-app-download/">Fomo app download</a> page on the app guide. Google Play rates it 4.6 out of 5 from 9.49K reviews, version 1.108.4, updated 30 November 2026, with 1M+ downloads.</p></div>
+        <div class="card"><span class="card-tag">Step 3</span><h3>Sign up</h3><p>Sign up with Apple ID or Google. When you sign up, Fomo sets up two wallets for you, one Solana and one EVM, with no seed phrase to write down.</p></div>
         <div class="card"><span class="card-tag">Step 4</span><h3>Check the code</h3><p>Confirm CODE10 shows as attached before you trade. The app asks for a code at login as long as no referrer is recorded and you have not traded.</p></div>
         <div class="card"><span class="card-tag">Step 5</span><h3>Check the fee line</h3><p>On your first trade, read the fee line. A $200 trade reads $0.90 or $0.95 with CODE10, $1.00 without it.</p></div>
         <div class="card"><span class="card-tag">Full guide</span><h3>Every step, in detail</h3><p>The five steps above are the short version. The full guide, with the two common mistakes and the fix if you already signed up without a code, is <a href="./how-to-join-fomo-family/">how to join Fomo Family</a>.</p></div>
@@ -385,7 +385,7 @@
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-3">Can a referral code be changed after it is recorded?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
-          <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>No. Once Fomo records a referrer for an account, that referrer stays: the programme gives no way to remove or swap them. This is stated in the Fomo Help Center, article 15171268.</p></div></div>
+          <div class="faq-panel" id="faq-panel-3"><div class="faq-panel-inner"><p>No. After Fomo logs a referrer on an account, that referrer is locked in: the programme offers no way to take them off or replace them. This is stated in the Fomo Help Center, article 15171268.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-panel-4">What is a Fomo clan?<span class="faq-chevron" aria-hidden="true">&#9662;</span></button>
