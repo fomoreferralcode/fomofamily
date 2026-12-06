@@ -1,0 +1,19 @@
+chain_or_route,route_type,order_size_usd,standard_fee,code10_fee,discount_applies,gas_policy,min_sell_usdc,referrer_share_25pct,source_article,checked
+Solana,lowest_fee_route,under 5 USDC,0.10 USDC fixed,0.10 USDC fixed,no,covered_by_fomo,2,0.025 USDC,help_14436214,2026-12-06
+Solana,lowest_fee_route,5 to 47.49 USDC,2.00%,2.00%,no,covered_by_fomo,2,0.50% of volume,help_14436214,2026-12-06
+Solana,lowest_fee_route,47.50 to 189.99 USDC,0.95 USDC fixed,0.95 USDC fixed,no,covered_by_fomo,2,0.2375 USDC,help_14436214,2026-12-06
+Solana,lowest_fee_route,190 USDC and above,0.50%,0.45%,yes_10_pct_off,covered_by_fomo,2,0.1125% of volume,help_14436214_and_15171268,2026-12-06
+Solana,other_solana_routes,any size above floor,0.50% (min 0.95 USDC),0.45% (min 0.95 USDC),above_0.95_floor,covered_by_fomo,2,25% of collected fee,help_14436214,2026-12-06
+Base,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+BNB Chain,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Monad,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Ethereum,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,5,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Robinhood Chain,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Arc,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas_usdc,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Elysium,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas_hype,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Lower-fee major tokens,excluded_spot_tier,BTC ETH SOL BNB and select majors,0.05%,0.05%,no,varies_by_chain,2_or_5,0.0125% of volume,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,200 USDC trade no code,1.00 USDC,n/a (no code),n/a,covered_by_fomo,2,n/a,help_14436214,2026-12-06
+Solana,fee_line_check,200 USDC trade CODE10 percentage rate,1.00 USDC,0.90 USDC,yes_10_pct_off,covered_by_fomo,2,0.225 USDC,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,200 USDC trade CODE10 fixed floor,1.00 USDC,0.95 USDC,yes_10_pct_off,covered_by_fomo,2,0.2375 USDC,help_14436214_and_15171268,2026-12-06
+Solana,fee_line_check,250 USDC trade,1.25 USDC,1.13 USDC,yes_10_pct_off,covered_by_fomo,2,0.2825 USDC,help_14436214_and_15171268,2026-12-06
+Perps,perps_taker,any size,0.095% per leg,0.095% per leg,no_referral_discount_verified,venue_collateral,varies,not_applicable_to_spot_code,help_15453645,2026-12-06
