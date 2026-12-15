@@ -9,6 +9,12 @@
 
 Live site: https://fomoreferralcode.github.io/fomofamily/
 
+Join with CODE10: https://fomo.family/r/CODE10
+
+Fee facts checked 6 December 2026 against the Fomo Help Center. This README was last updated on 16 December 2026.
+
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
+
 ## Contents
 
 - [Quick answers](#quick-answers)
@@ -26,7 +32,7 @@ Live site: https://fomoreferralcode.github.io/fomofamily/
 - **Which code?** CODE10. 10% off spot trading fees, from 0.50% to 0.45% per trade, when applied before your first trade. Join at https://fomo.family/r/CODE10
 - **Can a code be changed?** No. A referrer that is already recorded cannot be removed or changed to a different one (Help Center article 15171268).
 - **What is a clan?** A group of traders with its own feed and leaderboard. Money is never pooled: each member trades their own balance.
-- **Does the code work on perps?** No referral discount on perps has been verified. Perps taker fees are about 0.095% per leg.
+- **Does the code work on perps?** No referral discount on perps has been verified for the person who signs up. Perps taker fees are about 0.095% per leg. Referral rewards also count perps activity for the referrer, at a rate Fomo has not published.
 - **What is the $FAM token?** Not the app. The site fomofamily.app is a token page. It has no referral code.
 - **What is the Fomo affiliate program?** Up to 50% of the trading fees paid by the people you refer, vs 25% for a standard referrer. No minimum follower count. Apply at fomo.family/affiliates.
 - **Does Fomo have copy trading?** No. Follow plus trade alerts, thesis posts, and a leaderboard are what it offers instead.
@@ -71,8 +77,8 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 
 ## What this guide is not
 
-- Not a second referral hub. The money hub for CODE10 is https://fomoreferralcode.github.io/fomoreferralcode/ (fee tables, the 116-code registry, the which-code debunk). This repo is the branded front door for the "Fomo Family" phrase.
-- Not a download guide. App download and trade guides belong to the `fomoapp` repo (Wave-3).
+- Not a second referral hub. The money hub for CODE10 is https://fomoreferralcode.github.io/fomoreferralcode/ (fee tables, the 117-code registry, the which-code debunk). This repo is the branded front door for the "Fomo Family" phrase.
+- Not a download guide. App download and trade guides belong to the `fomoapp` repo.
 - Not a promise of earnings. The referral program page states the 25% rate, not a result. Referral counts and earnings are private and are never published here.
 - Not affiliated with FOMO Labs, Inc. This is an independent open-source referral verification resource. Fomo is a trading app; trading can lose money.
 
@@ -83,14 +89,14 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 - Fomo Help Center 14436558: Supported chains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Help Center: Features collection (clans, feed, leaderboard) - https://help.fomo.family/en/collections/19294006-features
+- Start page: https://fomoreferralcode.github.io/
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/
 - Hugging Face: https://huggingface.co/fomofamily
 
 ## Changelog
 
-- 7 December 2026: Wave-2. Four new pages (sign-up bonus debunk, for beginners, feed, referral code after signup) + sitemap, feed, llms.txt, README, index links. See [CHANGELOG.md](CHANGELOG.md).
-- 6 December 2026: Wave-1. Index + 4 spokes (how to join, referral program, clans, family vs app) + open data + QR invite bridge. See [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md). This guide was first published on 6 December 2026; the sign-up bonus, beginners, feed, and after-signup pages were added on 7 December 2026.
 
 ## License
 
