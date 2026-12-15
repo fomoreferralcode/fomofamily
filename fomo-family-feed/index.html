@@ -28,7 +28,7 @@
   <meta name="twitter:image" content="https://fomoreferralcode.github.io/fomofamily/assets/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
   <script type="application/ld+json">
   {
@@ -442,5 +442,21 @@
     }
   })();
   </script>
+<!-- Style A sticky Join/Copy bar, 16 Dec 2026. Join href is copied by script from the existing nav CTA; invite count in HTML unchanged. -->
+<div class="stickybar" role="region" aria-label="Join with CODE10">
+  <a class="stickybar-join" href="#top" data-sticky-join>Join With CODE10</a>
+  <button class="stickybar-copy" type="button" data-sticky-copy aria-live="polite">Copy CODE10</button>
+</div>
+<script>
+(function(){
+  var nav=document.querySelector('.nav-cta'), join=document.querySelector('[data-sticky-join]');
+  if(nav&&join){join.href=nav.href;}
+  var copy=document.querySelector('[data-sticky-copy]');
+  if(copy){copy.addEventListener('click',function(){
+    var done=function(){var o=copy.textContent;copy.textContent='CODE10 copied';setTimeout(function(){copy.textContent=o;},1600);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('CODE10').then(done,done);}else{done();}
+  });}
+})();
+</script>
 </body>
 </html>
