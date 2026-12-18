@@ -18,7 +18,7 @@
 - **Sign-up bonus:** There is no separate sign-up bonus. The benefit is 10% off spot fees with CODE10, applied before the first trade.
 - **For beginners:** First hour: confirm the code, fund the account, follow traders in the feed, join a clan, then make a small first trade and read the fee line.
 - **Feed:** Follow traders, get trade alerts, read thesis posts, and check the leaderboard. Fomo has no copy trading.
-- **After signup:** A recorded referrer cannot be changed. Support can attach a code only before the first trade and only if no referrer is recorded.
+- **After signup:** A recorded referrer cannot be changed. You can still add a code yourself before your first trade if no referrer is recorded; support attach is only if you signed up through a link and no referrer was recorded.
 
 ## Pages
 

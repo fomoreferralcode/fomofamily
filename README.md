@@ -51,7 +51,7 @@ Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by refer
 | [Fomo Family Sign-Up Bonus](https://fomoreferralcode.github.io/fomofamily/fomo-family-sign-up-bonus/) | There is no separate bonus. The benefit is the 10% discount with CODE10, and this page shows the proof. |
 | [Fomo Family for Beginners](https://fomoreferralcode.github.io/fomofamily/fomo-family-for-beginners/) | The first hour after sign-up: confirm the code, fund the account, follow traders, join a clan, trade small. |
 | [Fomo Family Feed](https://fomoreferralcode.github.io/fomofamily/fomo-family-feed/) | Follow traders, get trade alerts, read thesis posts, and check the leaderboard. No copy trading inside. |
-| [Fomo Referral Code After Signup](https://fomoreferralcode.github.io/fomofamily/fomo-referral-code-after-signup/) | A recorded referrer cannot be changed. Support can attach a code only before the first trade. |
+| [Fomo Referral Code After Signup](https://fomoreferralcode.github.io/fomofamily/fomo-referral-code-after-signup/) | A recorded referrer cannot be changed. You can still add a code yourself before your first trade. |
 
 ## The fee check
 
