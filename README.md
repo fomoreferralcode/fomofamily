@@ -13,7 +13,7 @@ Join with CODE10: https://fomo.family/r/CODE10
 
 Fee facts checked 6 December 2026 against the Fomo Help Center. This README was last updated on 16 December 2026.
 
-Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Perps referral trades count only after the referrer holds USDC in their own perps account; earlier perps trades do not count, perps rewards are separate from the cash balance, and Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
 
 ## Contents
 
@@ -69,11 +69,11 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 
 ## Open data
 
-- [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomofamily/data/fomo-fee-schedule-2026.csv) - Fee bands by chain and trade size, the $200 fee-line check, perps. CC BY 4.0.
+- [data/fomo-fee-schedule-2026.csv](https://fomoreferralcode.github.io/fomofamily/data/fomo-fee-schedule-2026.csv) - Fee bands by chain and trade size, the $250 decisive fee-line check ($1.13 with CODE10 vs $1.25 without; $200 is in the ambiguous $190 to $211 zone), perps. CC BY 4.0.
 - [data/fomo-family-facts-2026.json](https://fomoreferralcode.github.io/fomofamily/data/fomo-family-facts-2026.json) - Identity facts with a source and a check date on each one.
 - [data/fomo-family-quick-answers-2026.json](https://fomoreferralcode.github.io/fomofamily/data/fomo-family-quick-answers-2026.json) - Quick answers, verified against the Fomo Help Center.
 - [data/fomo-family-referral-codes-2026.csv](https://fomoreferralcode.github.io/fomofamily/data/fomo-family-referral-codes-2026.csv) - Small family-phrase registry: CODE10 plus the false-claim codes, with verdicts.
-- [scripts/fomo_family_check.py](https://github.com/fomoreferralcode/fomofamily/blob/main/scripts/fomo_family_check.py) - Fee calculator, the $200 fee-line check, facts validation, and the small registry audit. Run with Python 3.
+- [scripts/fomo_family_check.py](https://github.com/fomoreferralcode/fomofamily/blob/main/scripts/fomo_family_check.py) - Fee calculator, the $250 decisive fee-line check ($1.13 with CODE10 vs $1.25 without; $200 is in the ambiguous $190 to $211 zone), facts validation, and the small registry audit. Run with Python 3.
 
 ## What this guide is not
 
@@ -92,7 +92,8 @@ The $200 line has three honest outcomes: the Help Center does not say whether th
 - Start page: https://fomoreferralcode.github.io/
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/
-- Hugging Face: https://huggingface.co/fomofamily
+- CODE10 guides home: https://fomoreferralcode.github.io/
+- xzxmuserver.github.io: https://xzxmuserver.github.io/
 
 ## Changelog
 

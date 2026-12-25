@@ -3,6 +3,20 @@
 Notable changes to this guide, newest first. Dates are the day the change
 was published.
 
+## 25 December 2026
+
+- Nine supported chains including Ink (Solana, Base, BNB Chain, Monad,
+  Ethereum, Robinhood Chain, Arc, Elysium, Ink), one cash balance.
+- Removed links to the lost Hugging Face account; homepage now bridges
+  to the CODE10 guides home, the CODE10 hub, and xzxmuserver.github.io.
+- Canonical disclosure on every page: 25% of spot fees; perps referral
+  trades count only after the referrer holds USDC in their own perps
+  account, earlier perps trades do not count, perps rewards are separate
+  from the cash balance, and the perps rate is unpublished.
+- Fee-preview wording now leads with the decisive $250 check ($1.13 with
+  CODE10 vs $1.25 without); $200 is stated as the ambiguous zone.
+- Sitemap regenerated with every indexable page.
+
 ## 16 December 2026
 
 - README refreshed: invite link and disclosure added to the top, registry

@@ -11,6 +11,7 @@ Ethereum,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,
 Robinhood Chain,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
 Arc,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas_usdc,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
 Elysium,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas_hype,2,0.1125% of volume,help_14436214_and_14436558,2026-12-06
+Ink,evm_spot_route,any size,0.50%,0.45%,yes_10_pct_off,user_paid_quote_gas,2,0.1125% of volume,help_14436214_and_14436558,2026-12-24
 Lower-fee major tokens,excluded_spot_tier,BTC ETH SOL BNB and select majors,0.05%,0.05%,no,varies_by_chain,2_or_5,0.0125% of volume,help_14436214_and_15171268,2026-12-06
 Solana,fee_line_check,200 USDC trade no code,1.00 USDC,n/a (no code),n/a,covered_by_fomo,2,n/a,help_14436214,2026-12-06
 Solana,fee_line_check,200 USDC trade CODE10 percentage rate,1.00 USDC,0.90 USDC,yes_10_pct_off,covered_by_fomo,2,0.225 USDC,help_14436214_and_15171268,2026-12-06

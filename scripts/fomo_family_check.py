@@ -3,8 +3,11 @@
 
 Computes no-code vs CODE10 spot fees per Help Center #14436214 (fee bands)
 and #15171268 (10% discount, 0.50% -> 0.45%, code until first trade,
-referrer earns 25% of referred fees). Also runs the $200 three-outcome
-fee-line check, validates the Fomo Family facts file, and audits the
+referrer earns 25% of referred spot fees; perps referral trades count only
+after the referrer holds USDC in their own perps account, earlier perps
+trades do not count, perps rewards are separate from the cash balance, and
+the perps rate is unpublished). Also runs the $200 three-outcome
+fee-line check (the $250 preview, $1.13 vs $1.25, is the decisive one), validates the Fomo Family facts file, and audits the
 small family-phrase registry CSV.
 
 Usage:
@@ -27,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 SOLANA_STD_PCT = 0.0050
 REF_DISCOUNT = 0.10
-EVM_CHAINS = {"base", "bnb", "monad", "ethereum", "robinhood", "arc", "elysium"}
+EVM_CHAINS = {"base", "bnb", "monad", "ethereum", "robinhood", "arc", "elysium", "ink"}
 BASE_URL = "https://fomoreferralcode.github.io/fomofamily/"
 
 
@@ -80,7 +83,12 @@ def quote_spot_fee(order_usd: float, chain: str = "solana", has_code: bool = Tru
 
 
 def check_200() -> dict:
-    """The $200 fee-line check: three honest outcomes on a Solana trade."""
+    """The $200 fee-line check: three honest outcomes on a Solana trade.
+
+    $200 sits in the ambiguous $190-$211 zone; the decisive preview is
+    $250 ($1.13 with CODE10 vs $1.25 without), returned as
+    unambiguous_check.
+    """
     return {
         "order_usd": 200,
         "chain": "solana",
@@ -267,7 +275,7 @@ def main() -> None:
     parser.add_argument("--no-code", action="store_true",
                         help="Quote without a referral code")
     parser.add_argument("--check-200", action="store_true",
-                        help="Print the $200 three-outcome fee-line check")
+                        help="Print the $200 three-outcome fee-line check (decisive preview: $250)")
     parser.add_argument("--check-facts", metavar="JSON",
                         help="Validate the Fomo Family facts JSON file")
     parser.add_argument("--audit-registry", metavar="CSV",
@@ -286,7 +294,7 @@ def main() -> None:
         if args.json:
             print(json.dumps(out, indent=2))
             return
-        print("Fomo $200 Fee-Line Check | Solana lowest-fee route")
+        print("Fomo $200 Fee-Line Check (ambiguous zone; decisive preview is $250) | Solana lowest-fee route")
         print("No code: $%.2f" % out["no_code_usd"])
         print("CODE10 + percentage rate: $%.2f" % out["code10_percentage_rate_usd"])
         print("CODE10 + fixed floor: $%.2f" % out["code10_fixed_floor_usd"])
